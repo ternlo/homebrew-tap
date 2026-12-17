@@ -1,7 +1,7 @@
 # Template of the Homebrew cask; scripts/release.sh fills it in and pushes it to the tap.
 cask "ternlo" do
-  version "0.3.2"
-  sha256 "dff04c08680a2bad296cd6baa7c8c1e8ea6a4094e451b41bdea091d6af0eddc7"
+  version "0.3.3"
+  sha256 "4b94d03c51bb5eb666ba77a78adeb20702b35579573de37bbe8da759041f79c5"
 
   url "https://github.com/ternlo/releases/releases/download/v#{version}/Ternlo_#{version}_aarch64.dmg"
   name "Ternlo"
